@@ -1,0 +1,4 @@
+# Optional: OCR for scanned / broken-text PDFs and images.
+# Also needs the Tesseract program and its Persian data ('fas') installed.
+Pillow
+pytesseract

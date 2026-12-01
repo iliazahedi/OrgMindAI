@@ -1,0 +1,14 @@
+[
+  {
+    "question": "تسهیم کننده چیست",
+    "expect": { "title_contains": "جزوه", "text_contains": "Multiplexer" }
+  },
+  {
+    "question": "شبنم روی چمن",
+    "expect": { "title_contains": "شکرگزاری", "page": 3 }
+  },
+  {
+    "question": "راهکار افزایش درآمد",
+    "expect": { "title_contains": "شکرگزاری", "page": 101 }
+  }
+]

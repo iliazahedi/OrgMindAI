@@ -1,0 +1,6 @@
+.venv
+.env
+.git
+orgmind_data
+__pycache__
+*.pyc

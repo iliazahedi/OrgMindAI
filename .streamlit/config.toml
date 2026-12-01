@@ -1,0 +1,15 @@
+[server]
+maxUploadSize = 30          # MB, same as MAX_UPLOAD_BYTES in orgmind/config.py
+
+[browser]
+gatherUsageStats = false    # nothing leaves the machine
+
+[client]
+toolbarMode = "minimal"
+
+[theme]
+primaryColor = "#0f766e"
+backgroundColor = "#ffffff"
+secondaryBackgroundColor = "#f1f5f4"
+textColor = "#1f2933"
+font = "sans serif"

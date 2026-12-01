@@ -1,0 +1,32 @@
+# Environment / secrets
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Data: may contain confidential organization documents
+orgmind_data/
+*.db
+*.db-wal
+*.db-shm
+*.sqlite3
+
+# Real evaluation questions can reveal document content
+eval/questions.json
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db

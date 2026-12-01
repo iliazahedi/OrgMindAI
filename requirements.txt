@@ -1,0 +1,8 @@
+# Core (lower bounds only; after a successful install run `pip freeze > requirements.lock`
+# if you need a reproducible environment). Python 3.10 or newer.
+pypdfium2>=4.30   # primary PDF text reader (BSD/Apache licensed; keeps Persian word spacing)
+pypdf>=4.0        # fallback PDF reader
+python-docx>=1.1
+openpyxl>=3.1
+python-dotenv>=1.0
+streamlit>=1.50
